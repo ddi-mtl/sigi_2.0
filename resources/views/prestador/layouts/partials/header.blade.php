@@ -1,0 +1,162 @@
+<div class="navbar-custom">
+  <ul class="list-unstyled topbar-menu float-end mb-0">
+      <li class="dropdown notification-list d-lg-none">
+          <a class="nav-link dropdown-toggle arrow-none" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="false" aria-expanded="false">
+              <i class="dripicons-search noti-icon"></i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-animated dropdown-lg p-0">
+              <form class="p-3">
+                  <input type="text" class="form-control" placeholder="procurar ..." aria-label="Recipient's username">
+              </form>
+          </div>
+      </li>
+      
+      <li class="dropdown notification-list">
+          <a class="nav-link dropdown-toggle arrow-none" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="false" aria-expanded="false">
+              <i class="dripicons-bell noti-icon"></i>
+              <span class="noti-icon-badge"></span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-end dropdown-menu-animated dropdown-lg">
+
+              <!-- item-->
+              <div class="dropdown-item noti-title">
+                  <h5 class="m-0">
+                      <span class="float-end">
+                          <a href="javascript: void(0);" class="text-dark">
+                              <small>Clear All</small>
+                          </a>
+                      </span>Notificações
+                  </h5>
+              </div>
+
+             
+              <!-- All-->
+              <a href="javascript:void(0);" class="dropdown-item text-center text-primary notify-item notify-all">
+                  ver todos
+              </a>
+
+          </div>
+      </li>
+
+      <li class="dropdown notification-list d-none d-sm-inline-block">
+          <a class="nav-link dropdown-toggle arrow-none" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="false" aria-expanded="false">
+              <i class="dripicons-view-apps noti-icon"></i>
+          </a>
+          <div class="dropdown-menu dropdown-menu-end dropdown-menu-animated dropdown-lg p-0">
+
+              <div class="p-2">
+                  <div class="row g-0">
+                      <div class="col">
+                          <a class="dropdown-icon-item" href="#">
+                              <img src="{{ asset ('assets/images/brands/slack.png') }}" alt="slack">
+                              <span>Multitel Ticket</span>
+                          </a>
+                      </div>
+                      <div class="col">
+                          <a class="dropdown-icon-item" href="#">
+                              <img src="{{ asset ('assets/images/brands/github.png') }}" alt="Github">
+                              <span>Multitel Transporte</span>
+                          </a>
+                      </div>
+                      <div class="col">
+                          <a class="dropdown-icon-item" href="#">
+                              <img src="{{ asset ('assets/images/brands/dribbble.png') }}" alt="dribbble">
+                              <span>Multitel Agro</span>
+                          </a>
+                      </div>
+                  </div>
+
+                  <div class="row g-0">
+                      <div class="col">
+                          <a class="dropdown-icon-item" href="#">
+                              <img src="{{ asset ('assets/images/brands/bitbucket.png') }}" alt="bitbucket">
+                              <span>Multitel Digitotal</span>
+                          </a>
+                      </div>
+                      <div class="col">
+                          <a class="dropdown-icon-item" href="#">
+                              <img src="{{ asset ('assets/images/brands/dropbox.png') }}" alt="dropbox">
+                              <span>Multilab</span>
+                          </a>
+                      </div>
+                      <div class="col">
+                          <a class="dropdown-icon-item" href="#">
+                              <img src="{{ asset ('assets/images/brands/g-suite.png') }}" alt="G Suite">
+                              
+                              <span>#Somos#multi</span>
+                          </a>
+                      </div>
+                  </div> <!-- end row-->
+              </div>
+
+          </div>
+      </li>
+
+  
+
+      <li class="dropdown notification-list">
+          <a class="nav-link dropdown-toggle nav-user arrow-none me-0" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="false" aria-expanded="false">
+              <span class="account-user-avatar"> 
+                  <img  src="{{asset('assets/images/users/' .Auth::user()->avatar)}}" alt="user-image" class="rounded-circle">
+                 
+              </span>
+              <span>
+                  <span class="account-user-name">{{ Auth::user()->name }}</span>
+                  <span class="account-position">{{ Auth::user()->funcao }}</span>
+              </span>
+          </a>
+          <div class="dropdown-menu dropdown-menu-end dropdown-menu-animated topbar-dropdown-menu profile-dropdown">
+              <!-- item-->
+              <div class=" dropdown-header noti-title">
+                  <h6 class="text-overflow m-0">Bem Vindo  !</h6>
+              </div>
+
+              <!-- item-->
+              <a href="{{ route('perfil') }}" class="dropdown-item notify-item">
+                <i class="mdi mdi-account-circle me-1"></i>
+                <span>Minha Conta</span>
+            </a>
+              <!-- item-->
+              <a href="javascript:void(0);" class="dropdown-item notify-item">
+                  <i class="mdi mdi-account-edit me-1"></i>
+                  <span>Definições</span>
+              </a>
+
+              <!-- item-->
+              <a href="javascript:void(0);" class="dropdown-item notify-item">
+                  <i class="mdi mdi-lifebuoy me-1"></i>
+                  <span>Suporte & Ajuda</span>
+              </a>
+
+              <!-- item-->
+              <a href="javascript:void(0);" class="dropdown-item notify-item">
+                  <i class="mdi mdi-lock-outline me-1"></i>
+                  <span>Fechar Ecran</span>
+              </a>
+
+              <!-- item-->
+              <form method="POST" action="{{ route('logout') }}">
+                @csrf
+                <button type="submit" class="dropdown-item notify-item"><i class="mdi mdi-logout me-1"></i>
+                    <span>Sair</span></button>
+              </form>
+              
+          </div>
+      </li>
+
+  </ul>
+  <button class="button-menu-mobile open-left">
+      <i class="mdi mdi-menu"></i>
+  </button>
+  <div class="app-search dropdown d-none d-lg-block">
+      <form>
+          <div class="input-group">
+              <input type="text" class="form-control dropdown-toggle" placeholder="Procurar..." id="top-search">
+              <span class="mdi mdi-magnify search-icon"></span>
+              <button class="input-group-text btn-primary" type="submit">Procurar</button>
+          </div>
+      </form>
+
+     
+  </div>
+</div>

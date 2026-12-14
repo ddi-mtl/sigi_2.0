@@ -1,0 +1,44 @@
+# ===== Dependências =====
+/vendor/
+/node_modules/
+
+# ===== Uploads dos utilizadores (ficam só no servidor) =====
+/public/assets/images/users/*
+!/public/assets/images/users/.gitkeep
+
+# ===== Builds =====
+/public/build/
+/public/hot
+/public/storage
+
+# ===== Laravel storage =====
+/storage/*.key
+/storage/app/*
+!/storage/app/.gitignore
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# ===== Ambiente =====
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+
+# ===== Backups e ficheiros pesados =====
+/_backup_*/
+*.zip
+*.rar
+*.sql
+*.sql.gz
+*.mp4
+*.mov
+
+# ===== Sistema / IDE =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

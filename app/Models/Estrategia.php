@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Estrategia extends Model
+{
+    use HasFactory;
+    protected $table='estrategias';
+
+    protected $fillable = [
+        'ano',
+        'trimestre',
+        'estrategia',
+        'supervisor',
+        'status',
+    ];
+}
+
